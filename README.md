@@ -29,11 +29,11 @@ Pull before you start, push when you stop. Claude does both if you ask it to (CL
 ### basics: what looks like Scala
 1. [let and mut](tests/l01_let_and_mut.rs): `val` vs `var`, and shadowing.
 2. [Structs and methods](tests/l02_structs_and_methods.rs): case classes, `impl`, and why `;` matters.
-3. Enums and match: sealed traits, but shorter.
-4. Option, Result and `?`: no exceptions, no nulls.
+3. [Enums and match](tests/l03_enums_and_match.rs): sealed traits, but shorter.
+4. [Option, Result and `?`](tests/l04_option_result_and_question_mark.rs): no exceptions, no nulls.
 
 ### memory: what's new (no garbage collector)
-5. Stack and heap: where values live, and why Rust cares.
+5. [Stack and heap](tests/l05_stack_and_heap.rs): where values live, and why Rust cares.
 6. Ownership and moves: every value has one owner.
 7. Borrowing: `&` and `&mut`.
 8. String vs &str.

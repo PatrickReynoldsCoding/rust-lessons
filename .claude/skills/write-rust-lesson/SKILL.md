@@ -27,7 +27,8 @@ No tables, no syntax list, no "what you need to know first" essay. Those ideas g
 
 ## The steps: one test each
 - **One small idea per test.** Number them in order: `/// 3. mut on the variable lets you change fields.` above
-  `fn t3_mut_on_the_variable_lets_fields_change()`. 5–8 tests is normal.
+  `fn t3_mut_on_the_variable_lets_fields_change()`. About 5 tests per lesson. Keep the pace up: a step can
+  carry a little more (a couple of related lines), and nothing trivial gets a step of its own.
 - **Explain the idea in 1–3 comment lines at the top of the test, then the code.** Plain words. If Scala (or
   Python/TypeScript) has the same thing, say so in a few words in that comment ("like a companion object's `apply`").
 - **Grow the same concept.** Each test adds exactly one idea to the one before, until the whole concept is covered.

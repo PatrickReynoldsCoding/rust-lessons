@@ -9,8 +9,9 @@ Where the student is. Claude reads this at the start of a session and rewrites i
   variable?" Answer: always a new variable; the old one is hidden until its block ends (like Scala's inner-block
   shadowing, but Rust also allows it in the same block).
 
-**Now:** lesson 2, structs and methods, rewritten in the new step-by-step style (see SKILL.md). Not yet worked through.
+**Now:** lessons 2-5 are written, not yet worked through: structs and methods, enums and match,
+Option/Result/`?`, stack and heap. Student asked for a slightly faster pace: ~5 steps per lesson.
 
-**Next:** lesson 3, enums and match.
+**Next:** lesson 6, ownership and moves (builds on lesson 5's "freed at the `}`").
 
 **Open questions:** none.
