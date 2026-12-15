@@ -1,0 +1,5 @@
+# Lessons print what they do. These make `cargo test` (and RustRover's green arrow) show that output,
+# one test at a time so the prints from different tests don't mix.
+[env]
+RUST_TEST_NOCAPTURE = "1"
+RUST_TEST_THREADS = "1"
