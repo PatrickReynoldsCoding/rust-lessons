@@ -9,6 +9,8 @@ Where the student is. Claude reads this at the start of a session and rewrites i
   variable?" Answer: always a new variable; the old one is hidden until its block ends (like Scala's inner-block
   shadowing, but Rust also allows it in the same block).
 
-**Next:** lesson 2, structs and methods (case classes, `impl`, why `;` matters).
+**Now:** lesson 2, structs and methods, rewritten in the new step-by-step style (see SKILL.md). Not yet worked through.
+
+**Next:** lesson 3, enums and match.
 
 **Open questions:** none.

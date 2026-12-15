@@ -28,7 +28,7 @@ Pull before you start, push when you stop. Claude does both if you ask it to (CL
 
 ### basics: what looks like Scala
 1. [let and mut](tests/l01_let_and_mut.rs): `val` vs `var`, and shadowing.
-2. Structs and methods: case classes, `impl`, and why `;` matters.
+2. [Structs and methods](tests/l02_structs_and_methods.rs): case classes, `impl`, and why `;` matters.
 3. Enums and match: sealed traits, but shorter.
 4. Option, Result and `?`: no exceptions, no nulls.
 
